@@ -1,6 +1,8 @@
-"""
-Koch snowflake 
-COMP 110 - Recursion and Fractals
+"""Program to draw a Koch snowflake using Turtles.
+
+Authors:
+1. <PARTNER A INSERT YOUR NAME AND USD EMAIL HERE>
+2. <PARTNER B INSERT YOUR NAME AND USD EMAIL HERE>
 """
 
 import turtle

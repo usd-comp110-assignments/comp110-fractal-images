@@ -1,6 +1,8 @@
-"""
-Fractal Tree (Turtle) 
-COMP 110 
+"""Program to draw a fractal tree using Turtles.
+
+Authors:
+1. <PARTNER A INSERT YOUR NAME AND USD EMAIL HERE>
+2. <PARTNER B INSERT YOUR NAME AND USD EMAIL HERE>
 """
 import turtle
 import math
