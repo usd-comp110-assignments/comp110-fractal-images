@@ -14,21 +14,17 @@ ANGLE_DELTA = 0              # Change in angle between branches (degrees)
 LENGTH_SCALE = 0.0          # Scale factor for child branch lengths (0 < LENGTH_SCALE < 1)
 
 def draw_fractal_tree(t, branch_length, remaining_levels_of_recursion):
-    """
-    Draw recursive fractal tree using turtle movements.
+    """Draw recursive fractal tree using turtle movements.
 
-    Parameters:
-    - t (type: turtle.Turtle): The turtle object used for drawing.  The turtle's position and heading are set up to 
-                    start drawing the current branch. 
-    - branch_length (type: float): The length of the current branch.
-    - remaining_levels_recursion (type: int): Remaining levels of recursion, including 
-                    the current branch.
+    At the end of the function, the turtle's position and heading are restored to the same as 
+    when the function started.
 
-    Returns: None.
-       On returning, the turtle's position and heading are restored to the same as when the function was called.
+    Args:
+        t: The turtle object used for drawing.  The turtle's position and heading are set up to start drawing the current branch. 
+        branch_length: The length of the current branch.
+        remaining_levels_recursion: Remaining levels of recursion, including the current branch.
     """
    
-
     # conditional for recursive case
     pass # Replace this
 
@@ -53,15 +49,12 @@ def draw_fractal_tree(t, branch_length, remaining_levels_of_recursion):
     # Base case
     pass # Replace with what is needed
 
+
 def initialize_turtle():
-    """
-    Initializes the turtle graphics window and turtle.
+    """Initializes the turtle graphics window and turtle.
     
     Returns:
-    (type: tuple), (screen, t): 
-    - screen: The turtle Screen object.
-    - t: The turtle Turtle object.
-    
+        tuple:  The Screen object and the Turtle object
     """
 
     # Initialize the turtle graphics window and turtle.
@@ -87,6 +80,7 @@ def initialize_turtle():
 
 
 def main():
+    """Main function that initializes program and draws the fractal tree."""
     # Initialize turtle graphics
     screen, t = initialize_turtle()
 
