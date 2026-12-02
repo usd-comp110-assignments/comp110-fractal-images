@@ -80,7 +80,7 @@ def initialize_turtle():
 
 
 def main():
-    """Main function that initializes program and draws the fractal tree."""
+    """Initializes the screen/turtle and draws the fractal tree."""
     # Initialize turtle graphics
     screen, t = initialize_turtle()
 

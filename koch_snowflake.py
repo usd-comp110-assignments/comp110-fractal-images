@@ -12,50 +12,38 @@ INITIAL_SEGMENT_LENGTH = 400  # Initial length of a Koch segment
 TOTAL_RECURSION_DEPTH = 6  # Total levels of recursion
 
 def draw_koch_segment(t, length, remaining_levels_of_recursion):
-    """
-    Recursively draw on segment of the Koch snowflake.
+    """Recursively draw on segment of the Koch snowflake.
 
-    Parameters:
-    - t (type: turtle.Turtle): The turtle object used for drawing.  The turtle's position and heading are set up to 
-                    to begin drawing the segment. 
-    - length (type: float): The length of the segment (if it were draw as a single line).
-    - remaining_levels_recursion (type: int): Remaining levels of recursion, including 
-                    the current level.
+    At the end of the function, the direction of the turtle should be the same as when the function started,
+    and the position of the turtle should be length from its starting position, having moved in the direction
+    it had at the start of the function.
 
-    Returns: None.   On returning, the direction of the turtle should be the same as when the function was called,
-           and the position of the turtle should be length from its starting position, having moved in the direction
-           it had at the start of the function.
+    Args:
+        t: The turtle object used for drawing.  The turtle's position and heading are set up to to begin drawing the segment. 
+        length: The length of the segment (if it were draw as a single line).
+        remaining_levels_recursion: Remaining levels of recursion, including the current level. 
     """
     
     pass # Replace this with your implementation of the function.
 
 def draw_koch_snowflake(t, segment_length, levels_of_recursion):
-    """
-    Draw a Koch snowflake by drawing three Koch segments, one for each side
-    of an equilateral triangle.
+    """Draw a Koch snowflake by drawing three Koch segments, one for each side of an equilateral triangle.
 
-    Parameters:
-    - t (type: turtle.Turtle): The turtle object used for drawing.  The turtle's position and heading are set up to 
-                    to begin drawing the first segment. 
-    - segment_length (type: float): The length of each segment (if it were draw as a single line).
-    - levels_of_recursion (type: int): Total levels of recursion for each segment.
-
-    Returns: None.
+    Args:
+        t: The turtle object used for drawing.  The turtle's position and heading are set up to begin drawing the first segment. 
+        segment_length: The length of each segment (if it were draw as a single line).
+        levels_of_recursion: Total levels of recursion for each segment.
     """
-     
     for _ in range(3):
         draw_koch_segment(t, segment_length, levels_of_recursion)
         t.right(120) 
 
+
 def initialize_turtle():
-    """
-    Initializes the turtle graphics window and turtle.
+    """Initializes the turtle graphics window and turtle.
     
     Returns:
-    (type: tuple), (screen, t): 
-    - screen: The turtle Screen object.
-    - t: The turtle Turtle object.
-    
+        tuple:  The Screen object and the Turtle object
     """
 
     # Initialize the turtle graphics window and turtle.
@@ -79,7 +67,10 @@ def initialize_turtle():
 
     return screen, t
 
+
 def main():
+    """Initializes the screen/turtle and draws a koch snowflake."""
+
     # Initialize turtle graphics
     screen, t = initialize_turtle()
 
