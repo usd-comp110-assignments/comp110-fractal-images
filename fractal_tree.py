@@ -9,9 +9,11 @@ import math
 
 CANVAS_SIZE = 700
 INITIAL_BRANCH_LENGTH = 300  # Initial branch length
-TOTAL_RECURSION_DEPTH = 0    # Total levels of recursion
+
+# To Do: Replace the following "placeholder" values (0) to actual values
+LENGTH_SCALE = 0.0           # Scale factor for child branch lengths (0 < LENGTH_SCALE < 1)
 ANGLE_DELTA = 0              # Change in angle between branches (degrees)
-LENGTH_SCALE = 0.0          # Scale factor for child branch lengths (0 < LENGTH_SCALE < 1)
+TOTAL_RECURSION_DEPTH = 0    # Total levels of recursion
 
 def draw_fractal_tree(t, branch_length, remaining_levels_of_recursion):
     """Draw recursive fractal tree using turtle movements.
@@ -26,28 +28,30 @@ def draw_fractal_tree(t, branch_length, remaining_levels_of_recursion):
     """
    
     # conditional for recursive case
-    pass # Replace this
+    if True: # To Do: Replace this with a valid condition to check for the recursive case
+        # Step 1: Draw the current branch
+        pass  # To Do: Replace this with code for step 1
 
-    # draw the current branch
-    pass  # Replace this 
+        # Step 2: Draw the left subtree.
+        
+        # Make sure turtle position and heading and set up for drawing the left subtree.
+        pass  # To Do: Replace this with code to change the turtle's heading
 
-    # draw the left subtree:
-    # make sure turtle position and heading and set up for drawing the left subtree.
-    pass  # Replace this 
-    # recursive call to draw the left subtree
-    pass  # Replace this 
+        # recursive call to draw the left subtree
+        pass  # To Do: Replace this with code to do the recursive call
 
-    # draw the right subtree:
-    # make sure turtle position and heading and set up for drawing the right subtree.
-    pass  # Replace this 
-    # recursive call to draw the right subtree
-    pass  # Replace this 
+        # Step 3: Draw the right subtree:
 
-    # restore heading and position to what it was at the start of the function.
-    pass  # Replace this 
+        # Make sure turtle position and heading and set up for drawing the right subtree.
+        pass  # To Do: Replace this with code to change the turtle's heading
 
-    # Base case
-    pass # Replace with what is needed
+        # recursive call to draw the right subtree
+        pass  # To Do: Replace this with code to do the recursive call
+
+        # Step 4: restore heading and position to what it was at the start of the function.
+        pass  # To Do: Replace this with code for step 4.
+
+    # To Do: Handle the base case
 
 
 def initialize_turtle():
