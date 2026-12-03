@@ -26,6 +26,7 @@ def draw_koch_segment(t, length, remaining_levels_of_recursion):
     
     pass # Replace this with your implementation of the function.
 
+
 def draw_koch_snowflake(t, segment_length, levels_of_recursion):
     """Draw a Koch snowflake by drawing three Koch segments, one for each side of an equilateral triangle.
 
